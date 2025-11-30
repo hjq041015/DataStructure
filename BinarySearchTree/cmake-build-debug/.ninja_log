@@ -1,0 +1,9 @@
+# ninja log v6
+2	138	7857405740320338	CMakeFiles/BinarySearchTree.dir/main.c.obj	babf33d4b26a98db
+140	379	7857405741703641	BinarySearchTree.exe	bba88fde8516e6b6
+4	103	7857405821500953	CMakeFiles/BinarySearchTree.dir/main.c.obj	babf33d4b26a98db
+104	247	7857405822503015	BinarySearchTree.exe	bba88fde8516e6b6
+3	99	7857406305037088	CMakeFiles/BinarySearchTree.dir/main.c.obj	babf33d4b26a98db
+100	235	7857406306006997	BinarySearchTree.exe	bba88fde8516e6b6
+3	121	7857410671437811	CMakeFiles/BinarySearchTree.dir/main.c.obj	babf33d4b26a98db
+121	265	7857410672620134	BinarySearchTree.exe	bba88fde8516e6b6

@@ -1,0 +1,9 @@
+# ninja log v6
+1	104	7850703604550441	CMakeFiles/AdjMatrixGraph.dir/main.c.obj	5a89ff51796ddec8
+105	259	7850703605592948	AdjMatrixGraph.exe	d1254e8c1ed8d0b3
+3	86	7850703961661764	CMakeFiles/AdjMatrixGraph.dir/main.c.obj	5a89ff51796ddec8
+87	209	7850703962495564	AdjMatrixGraph.exe	d1254e8c1ed8d0b3
+3	94	7850704149724053	CMakeFiles/AdjMatrixGraph.dir/main.c.obj	5a89ff51796ddec8
+95	222	7850704150636876	AdjMatrixGraph.exe	d1254e8c1ed8d0b3
+3	92	7850704363386497	CMakeFiles/AdjMatrixGraph.dir/main.c.obj	5a89ff51796ddec8
+93	220	7850704364282193	AdjMatrixGraph.exe	d1254e8c1ed8d0b3

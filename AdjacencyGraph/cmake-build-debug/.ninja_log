@@ -1,0 +1,15 @@
+# ninja log v6
+1	123	7851477846314322	CMakeFiles/AdjacencyGraph.dir/main.c.obj	3f3eddaa65863c89
+124	256	7851477847547956	AdjacencyGraph.exe	b2215b3f0008469b
+11	213	7852292593793766	CMakeFiles/AdjacencyGraph.dir/main.c.obj	3f3eddaa65863c89
+213	401	7852292595812988	AdjacencyGraph.exe	b2215b3f0008469b
+3	96	7852293007626830	CMakeFiles/AdjacencyGraph.dir/main.c.obj	3f3eddaa65863c89
+97	215	7852293008567540	AdjacencyGraph.exe	b2215b3f0008469b
+3	176	7852304071072020	CMakeFiles/AdjacencyGraph.dir/main.c.obj	3f3eddaa65863c89
+177	318	7852304072814031	AdjacencyGraph.exe	b2215b3f0008469b
+4	112	7852304669387232	CMakeFiles/AdjacencyGraph.dir/main.c.obj	3f3eddaa65863c89
+113	245	7852304670477394	AdjacencyGraph.exe	b2215b3f0008469b
+4	142	7852307057089306	CMakeFiles/AdjacencyGraph.dir/main.c.obj	3f3eddaa65863c89
+142	335	7852307058472034	AdjacencyGraph.exe	b2215b3f0008469b
+3	120	7852333169246139	CMakeFiles/AdjacencyGraph.dir/main.c.obj	3f3eddaa65863c89
+121	270	7852333170428374	AdjacencyGraph.exe	b2215b3f0008469b

@@ -1,0 +1,4 @@
+# ninja log v6
+1	303	7847161145060709	build.ninja	a4a9734eb67cc21a
+0	88	7847161145278965	CMakeFiles/threadedBinaryTree.dir/threadedBinaryTree.c.obj	1997916e795098e6
+89	215	7847161146163916	threadedBinaryTree.exe	eaec8061459af19a
