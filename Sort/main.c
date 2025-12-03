@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <stdlib.h>
 
 /**
  * 冒泡排序函数
@@ -265,8 +266,71 @@ void heapSort(int * arr, int size) {
     }
 }
 
+/**
+ * @brief 归并排序中的合并函数，将两个已排序的子数组合并成一个有序数组
+ * @param arr 待合并的数组指针
+ * @param left 左边界索引
+ * @param right 右边界索引
+ * @param mid 中间分割点索引，左子数组为[left, mid]，右子数组为[mid+1, right]
+ */
+void merge(int *arr, int left, int right, int mid) {
+    int i = left;
+    int j = mid + 1;
+    int k = 0;
+    int size = right - left + 1;
+    int * tmp = malloc(sizeof(int) *size);
+
+    // 合并两个有序子数组到临时数组中
+    while(i <= mid && j <= right) {
+        if(arr[i] < arr[j]) {
+            tmp[k++] = arr[i++];
+        } else {
+            tmp[k++] = arr[j++];
+        }
+    }
+
+    // 处理左子数组剩余元素
+    while(i <= mid) {
+        tmp[k++] = arr[i++];
+    }
+
+    // 处理右子数组剩余元素
+    while (j <= right) {
+        tmp[k++] = arr[j++];
+    }
+
+    // 将临时数组中的合并结果复制回原数组
+    for (int t = 0; t < size; ++t) {
+        arr[left + t] = tmp[t];
+    }
+    free(tmp);
+}
 
 
+/**
+ * 归并排序函数，使用分治法对数组进行递归排序
+ * @param arr 待排序的整型数组指针
+ * @param left 排序区间的左边界索引
+ * @param right 排序区间的右边界索引
+ *
+ * 该函数通过递归将数组分解为更小的子数组，然后合并已排序的子数组来实现排序
+ */
+void mergeSort(int * arr,int left, int right) {
+    // 递归终止条件：当左边界大于等于右边界时，表示子数组只有一个元素或为空
+    if(left >= right) return;
+
+    // 计算中间位置，将数组分为两个子数组
+    int mid = (left + right) / 2;
+
+    // 递归排序左半部分
+    mergeSort(arr,left,mid);
+
+    // 递归排序右半部分
+    mergeSort(arr,mid + 1,right);
+
+    // 合并两个已排序的子数组
+    merge(arr,left,right,mid);
+}
 
 
 
@@ -274,7 +338,7 @@ void heapSort(int * arr, int size) {
 
 int main(void) {
     int arr[] = {3,5,7,2,9,0,6,1,8,4};
-    heapSort(arr,10);
+    mergeSort(arr,0,9);
     for (int i = 0; i < 10; ++i) {
         printf("%d ",arr[i]);
     }
